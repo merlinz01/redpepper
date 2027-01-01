@@ -39,7 +39,7 @@
     "eslint-plugin-prettier": "^5.5.4",
     "eslint-plugin-vue": "^10.11.1",
     "npm-run-all2": "^9.0.1",
-    "prettier": "^3.8.3",
+    "prettier": "^3.10.3",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2",
     "unplugin-auto-import": "^21.0.0",
